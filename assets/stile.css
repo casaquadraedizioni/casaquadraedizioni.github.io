@@ -1,0 +1,67 @@
+/* Casa Quadra Edizioni: stile unico del sito. Solo caratteri di sistema: niente Google Fonts, niente richieste a terzi. */
+:root {
+  --crema: #F6F0E6;
+  --carta: #FFFDF8;
+  --inchiostro: #2E2A26;
+  --grigio: #6E645A;
+  --linea: #E2D8CA;
+  --terracotta: #C2573A;
+  --accento: #5E7A62; /* colore del volume: cambia qui */
+  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--crema); color: var(--inchiostro);
+  font-family: var(--sans); font-size: 17px; line-height: 1.6;
+}
+a { color: var(--inchiostro); }
+img { max-width: 100%; height: auto; display: block; }
+.pagina { max-width: 680px; margin: 0 auto; padding: 28px 22px 40px; }
+.testata { display: flex; justify-content: center; padding: 8px 0 18px; }
+.testata img { width: 180px; }
+.occhiello {
+  text-align: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--accento); font-weight: 600; margin: 0 0 6px;
+}
+h1 {
+  font-family: var(--serif); font-weight: 400; text-align: center;
+  font-size: clamp(32px, 7vw, 46px); line-height: 1.12; margin: 0 0 14px;
+}
+h2 { font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.2; margin: 34px 0 12px; }
+.attacco { text-align: center; font-family: var(--serif); font-size: 20px; color: var(--grigio); margin: 0 auto 24px; max-width: 32em; }
+.foto { border-radius: 6px; overflow: hidden; margin: 0 0 26px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.elenco { list-style: none; padding: 0; margin: 0; }
+.elenco li { padding: 12px 0 12px 30px; border-bottom: 1px solid var(--linea); position: relative; }
+.elenco li::before {
+  content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px;
+  background: var(--accento); border-radius: 2px;
+}
+.elenco strong { font-weight: 600; }
+.riquadro {
+  background: var(--carta); border: 1px solid var(--linea); border-radius: 8px;
+  padding: 24px 22px; margin: 34px 0 10px;
+}
+.riquadro h2 { margin-top: 0; }
+label { display: block; font-size: 15px; }
+input[type=email] {
+  width: 100%; font: inherit; padding: 13px 14px; margin: 6px 0 14px;
+  border: 1px solid #CFC3B3; border-radius: 6px; background: #fff; color: var(--inchiostro);
+}
+input[type=email]:focus { outline: 2px solid var(--accento); outline-offset: 1px; }
+.consenso { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--grigio); margin-bottom: 18px; }
+.consenso input { margin-top: 4px; width: 18px; height: 18px; flex: none; }
+button {
+  width: 100%; font: inherit; font-weight: 600; padding: 14px; border: 0; border-radius: 6px;
+  background: var(--accento); color: #fff; cursor: pointer;
+}
+button:hover { filter: brightness(.95); }
+.nota { font-size: 14px; color: var(--grigio); margin: 12px 0 0; }
+.piede { text-align: center; font-size: 14px; color: var(--grigio); border-top: 1px solid var(--linea); margin-top: 40px; padding-top: 20px; }
+.piede img { width: 34px; margin: 0 auto 10px; }
+.testo h2 { font-size: 22px; margin-top: 28px; }
+.testo p, .testo li { color: var(--inchiostro); }
+.volumi { list-style: none; padding: 0; }
+.volumi li { background: var(--carta); border: 1px solid var(--linea); border-radius: 8px; padding: 16px 18px; margin-bottom: 12px; }
+.volumi .titolo { font-family: var(--serif); font-size: 21px; }

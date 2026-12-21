@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Il Kit del ricordo · Casa Quadra Edizioni</title>
+<link rel="icon" href="../assets/casa_quadra_simbolo_colore.svg">
+<link rel="stylesheet" href="../assets/stile.css">
+<style>
+:root{--accento:#783b3b}
+main{width:min(94%,940px);margin:auto;padding:16px 10px 24px}
+.testata img{width:142px}
+article{background:var(--carta);border:1px solid var(--linea);border-radius:16px;padding:clamp(18px,4vw,42px);display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;align-items:center}
+.intro,.files{grid-column:1}
+h1,.occhiello{text-align:left}
+h1{color:var(--accento);margin:8px 0 12px}
+.occhiello{font-size:11px;letter-spacing:.1em}
+p{margin:0 0 12px;font-size:16px;line-height:1.5}
+figure{margin:0;grid-column:2;grid-row:1/3;transform:rotate(2deg);box-shadow:0 6px 21px #513e2824;border:1px solid #e8dfd3}
+.files a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;padding:12px 10px;line-height:1.35;border-bottom:1px solid var(--linea);font-weight:600;font-size:16px}
+.files a:after{content:"↓";font-size:24px;padding-left:8px}
+.files a:first-child{color:white;background:var(--accento);border-radius:8px;padding:14px}
+small{display:block;font-size:13px;font-weight:400;margin-top:3px}
+.files a:hover span{text-decoration:underline}
+section,details,footer{max-width:640px;margin:26px auto;padding:0 12px}
+h2{font-size:24px;color:var(--accento);margin:0 0 8px}
+summary{cursor:pointer;color:var(--accento);font-weight:600}
+details{border-block:1px solid var(--linea);padding-block:16px}
+details p{margin-top:12px}
+footer{font-size:14px}
+@media(max-width:740px){article{display:flex;flex-direction:column;align-items:stretch;gap:5px}figure{width:84%;margin:22px auto 10px}.testata img{width:125px}.testata{padding:0 0 14px}main{padding-inline:3px}.files a{font-size:15px}}
+</style>
+<main>
+<header class="testata"><a href="../"><img src="../assets/casa_quadra_logo_colore.svg" alt="Casa Quadra Edizioni"></a></header>
+<article>
+<div class="intro">
+<p class="occhiello">Mamma, raccontami la tua storia</p>
+<h1>Il Kit del ricordo</h1>
+<p>Se un ricordo non ci sta in una pagina, qui ne trovi un’altra. Scarica gratis quello che ti serve, senza iscriverti.</p>
+</div>
+<div class="files">
+<a href="kit-mamma.pdf" download><span>Scarica il Kit completo<small>PDF · 20 pagine A4 · 19,6 MB</small></span></a>
+<a href="cartoline.zip" download><span>52 cartoline per il telefono<small>ZIP · una per ogni tappa · 3,2 MB</small></span></a>
+<a href="albero-a3.pdf" download><span>Albero genealogico illustrato<small>PDF · un foglio A3 · 3,4 MB</small></span></a>
+</div>
+<figure><img src="albero.png" alt="L’ulivo della famiglia con gli spazi per i nomi, dai bisnonni ai nipoti"></figure>
+</article>
+<section>
+<h2>Da dove cominciare?</h2>
+<p>Scegli una cartolina e portala al prossimo incontro. Puoi anche aprire lo ZIP sul telefono e inviare la domanda che ti incuriosisce di più.</p>
+<p>Per stampare a casa, usa fogli A4, solo fronte, al 100%. Nel Kit trovi anche il biglietto regalo, il foglio a righe, due cornici per le foto e undici domande di riserva. Per l’albero, unisci le pagine 19 e 20 seguendo i segni di taglio.</p>
+</section>
+<details><summary>Ricevi le novità di Casa Quadra (facoltativo)</summary>
+<p>Se vuoi, ti scriviamo quando escono nuovi libri e materiali gratuiti. Conferma l’iscrizione dall’email che riceverai. Puoi cancellarti quando vuoi.</p>
+<form method="post" action="https://da1f59e7.sibforms.com/serve/MUIFAMFIjDX7gV4ZuiyBrIo9UbcZX9OeUAO9WDuzi16L231UMo_3nssLoOSerfM4euQsEkmJLZ-V_oczdpd1mETyVFG3vilMGJEVNhn2YWQ5bSx8xrSlKMg0ZV7wcEhqOVlpkSTwJtAHUqfei_ARKu4G5dpw3vNjbhTb3F8WK0U5pS2ZuMSVJNpXttPl4lXjiR6_6xOmxmwUTvfi7g==">
+      <label for="email">La tua email</label>
+      <input type="email" id="email" name="EMAIL" autocomplete="email" required placeholder="nome@esempio.it">
+      <div class="consenso">
+        <input type="checkbox" id="consenso" name="OPT_IN" value="1" required>
+        <label for="consenso">Voglio ricevere la newsletter di Casa Quadra Edizioni (uscite e materiali gratuiti, al massimo due email al mese). Ho letto l'<a href="../privacy/">informativa privacy</a>.</label>
+      </div>
+      <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <input type="hidden" name="locale" value="it">
+      <input type="hidden" name="html_type" value="simple">
+      <button type="submit">Iscrivimi alla newsletter</button>
+    </form>
+</details>
+<footer>Casa Quadra Edizioni · <a href="../privacy/">Privacy</a> · Materiali per uso personale</footer>
+</main>
+<script src="conteggio.js"></script></html>
